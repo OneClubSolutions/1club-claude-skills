@@ -1,0 +1,13 @@
+{
+  "name": "1club",
+  "description": "Free Claude Code skills from 1Club: client work, launches, ads checks, tracking audits and the habits that keep long projects tidy.",
+  "owner": { "name": "1Club Solutions", "url": "https://1club.ca" },
+  "plugins": [
+    {
+      "name": "1club-skills",
+      "source": "./plugins/1club-skills",
+      "description": "18 working skills for people who run a business with Claude Code: client site redesigns, tracking audits, quotes, launches, ads checks, posting, refunds and session hygiene.",
+      "homepage": "https://1club.ca/skills/"
+    }
+  ]
+}

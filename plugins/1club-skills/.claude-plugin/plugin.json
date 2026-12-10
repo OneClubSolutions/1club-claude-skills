@@ -1,0 +1,10 @@
+{
+  "name": "1club-skills",
+  "version": "1.0.0",
+  "description": "18 working skills for people who run a business with Claude Code: client site redesigns, tracking audits, quotes, launches, ads checks, posting, refunds and session hygiene.",
+  "author": { "name": "1Club Solutions", "url": "https://1club.ca" },
+  "homepage": "https://1club.ca/skills/",
+  "repository": "https://github.com/OneClubSolutions/1club-claude-skills",
+  "license": "MIT",
+  "keywords": ["claude-code", "skills", "small-business", "marketing", "client-work"]
+}
